@@ -1,6 +1,17 @@
 /** @type {import('next').NextConfig} */
+ 
 const nextConfig = {
-  /* config options here */
-};
+cacheComponents: true,
+
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "placecats.com", /*dette skal ændres ift API'et*/
+        pathname: "/**",
+      },
+    ],
+  },
+}
 
 export default nextConfig;
